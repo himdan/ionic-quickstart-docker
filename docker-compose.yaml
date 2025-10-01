@@ -1,0 +1,5 @@
+version: '3.4'
+services:
+  ionic_cli:
+    image: ionic_cross_platform:latest
+    tty: true
